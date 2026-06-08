@@ -36,6 +36,10 @@ export const metadata: Metadata = {
     'portfolio',
   ],
   authors: [{ name: profile.name }],
+  icons: {
+    icon: [{ url: '/favicon.png', type: 'image/png' }],
+    apple: [{ url: '/favicon.png', type: 'image/png' }],
+  },
   openGraph: {
     title: `${profile.name} | Portfolio`,
     description: profile.tagline,
