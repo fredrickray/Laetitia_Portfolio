@@ -4,7 +4,7 @@ import { useEffect } from 'react';
 import { profile } from '@/data/profile';
 
 const RESUME_URL = '/resume.pdf';
-const RESUME_FILENAME = 'Laetitia_Ngaji_CV.pdf';
+const RESUME_FILENAME = 'Laetitia_Ngaji_Resume.pdf';
 
 type ResumeModalProps = {
   open: boolean;

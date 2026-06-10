@@ -5,12 +5,12 @@ export type SkillGroup = {
 
 export const skillGroups: SkillGroup[] = [
   {
-    label: 'Design',
-    items: ['Figma', 'Wireframing', 'Mockups', 'Interactive Prototypes', 'Usability Testing'],
+    label: 'Web Development',
+    items: ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL'],
   },
   {
-    label: 'Development',
-    items: ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL', 'Fetch API'],
+    label: 'Design',
+    items: ['Figma', 'Wireframing & Prototyping', 'UI/UX Principles'],
   },
   {
     label: 'Marketing & Content',
@@ -19,17 +19,16 @@ export const skillGroups: SkillGroup[] = [
       'Social Media Management',
       'Digital Marketing',
       'Brand Storytelling',
-      'Audience Growth',
       'Video Editing',
+      'Audience Growth & Community Building',
     ],
   },
   {
-    label: 'Core Strengths',
+    label: 'Soft Skills',
     items: [
       'Written & Verbal Communication',
       'Team Collaboration',
       'Problem-Solving',
-      'Community Building',
     ],
   },
 ];

@@ -186,7 +186,7 @@ export default function Home() {
             <p className="section-label">Education</p>
             <h2 className="section-title">{profile.education.degree}</h2>
             <p className="edu-meta mono">
-              {profile.education.school} · {profile.education.period}
+              {profile.education.school} · {profile.education.period} · {profile.education.location}
             </p>
             <p className="edu-desc">{profile.education.description}</p>
           </Reveal>
@@ -433,6 +433,11 @@ export default function Home() {
         .focus.development {
           background: var(--accent-soft);
           color: var(--accent);
+        }
+
+        .focus.marketing {
+          background: color-mix(in srgb, var(--primary) 12%, transparent);
+          color: var(--primary-light);
         }
 
         .timeline-body h3 {

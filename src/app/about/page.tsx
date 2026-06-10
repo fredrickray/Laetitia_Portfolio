@@ -88,7 +88,7 @@ export default function AboutPage() {
             <p className="section-label">Education</p>
             <h2 className="section-title">{profile.education.degree}</h2>
             <p className="edu-meta mono">
-              {profile.education.school} · {profile.education.period}
+              {profile.education.school} · {profile.education.period} · {profile.education.location}
             </p>
             <p className="edu-desc">{profile.education.description}</p>
           </Reveal>
