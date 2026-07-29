@@ -30,8 +30,8 @@ export default function HeroVisual() {
           <div className="row">
             <span className="mono">03</span>
             <div>
-              <strong>Story & Growth</strong>
-              <p>Content · Community · Brand</p>
+              <strong>Marketing</strong>
+              <p>Script · Video · Brand Story</p>
             </div>
           </div>
         </div>

@@ -2,8 +2,8 @@ export const profile = {
   name: 'Laetitia Ngaji',
   firstName: 'Laetitia',
   brand: 'Laetitia Ngaji',
-  role: 'UI/UX Designer · Web Developer · Digital Storyteller',
-  shortRole: 'Design · Web · Content',
+  role: 'UI/UX Designer · Web Developer · Marketing & Storytelling',
+  shortRole: 'Design · Web · Marketing',
   tagline:
     'Building user-centered experiences that connect clear design, practical development, and thoughtful storytelling.',
   availability: 'Open to internships, junior roles, and collaborations',
@@ -17,9 +17,10 @@ export const profile = {
   aboutExtended:
     'Experienced in translating complex concepts into accessible stories and building digital products from ideation to execution. Eager to apply technical knowledge and marketing expertise to deliver user-centric solutions in a dynamic tech environment.',
   education: {
-    degree: 'BSc Computer Science',
+    degree: 'BSc, Computer Science',
     school: 'Veritas University',
     period: '10/2022 – 06/2026',
+    location: 'Abuja, Nigeria',
     description:
       'Built a strong foundation in software development, algorithms, data structures, and web technologies — while exploring the intersection of technology and digital communication through content creation.',
   },
@@ -33,8 +34,8 @@ export const profile = {
       text: 'Responsive pages and interactive features with HTML, CSS, JavaScript, PHP, and MySQL.',
     },
     {
-      title: 'Content & Community',
-      text: 'Brand storytelling, social media, and audience growth grounded in clear communication.',
+      title: 'Marketing & Storytelling',
+      text: 'Promotional content, brand storytelling, and audience engagement across video, script, and community.',
     },
   ],
   principles: [
